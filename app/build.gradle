@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+android {
+    namespace 'com.roaabelliel.home'
+    compileSdk 35
+    useLibrary "android.test.runner", false
+    useLibrary "android.test.base", false
+    defaultConfig {
+        applicationId 'com.roaabelliel.home'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+        testInstrumentationRunner 'android.test.InstrumentationTestRunner'
+    }
+}
